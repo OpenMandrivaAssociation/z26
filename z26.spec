@@ -6,6 +6,7 @@ License:	GPLv2+
 Group:		Emulators
 URL:		https://www.whimsey.com/z26/z26.html
 Source0:	http://www.whimsey.com/z26/%{name}v%{version}s.zip
+BuildRequires:	make
 BuildRequires:	pkgconfig(sdl)
 BuildRequires:	pkgconfig(gl)
 BuildRequires:	pkgconfig(glu)
